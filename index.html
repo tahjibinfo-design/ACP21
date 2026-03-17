@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Learning - Loops and Methods</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        #numbers,
+        #random,
+        #date {
+            font-weight: bold;
+            color: #2196F3;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>JavaScript Learning: Loops and Methods</h1>
+
+    <div class="section">
+        <h2>Numbers from 1 to 10</h2>
+        <p>Using a loop to display numbers:</p>
+        <p id="numbers"></p>
+    </div>
+
+    <div class="section">
+        <h2>Random Number Generator</h2>
+        <p>A random value between 0-99:</p>
+        <p id="random"></p>
+    </div>
+
+    <div class="section">
+        <h2>Today's Date</h2>
+        <p id="date"></p>
+    </div>
+
+    <script>
+
+        let numbersList = "";
+        for (let i = 1; i <= 10; i++) {
+            numbersList += i + " ";
+        }
+        document.getElementById("numbers").textContent = numbersList;
+
+
+        let randomNum = Math.floor(Math.random() * 100);
+        document.getElementById("random").textContent = "The random value is " + randomNum;
+
+        let today = new Date();
+        document.getElementById("date").textContent = "Today's Date is " + today.getDate();
+    </script>
+
+</body>
+
+</html>
